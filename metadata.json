@@ -1,0 +1,6 @@
+{
+  "name": "HR Job Application Tracking System",
+  "description": "A clean, functional HR recruitment and job application tracking system demonstrating a full core recruitment workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
